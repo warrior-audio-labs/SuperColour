@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380">
+<rect width="420" height="380" fill="#1f2630"/>
+<rect x="1" y="1" width="418" height="378" fill="none" stroke="#4a5560"/>
+<text x="300" y="15" font-family="Arial, sans-serif" font-size="11" fill="#f0f0f0" text-anchor="middle" font-weight="bold">Supercolour</text>
+<text x="45" y="24" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Root pitch</text>
+<text x="120" y="24" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Fine tune</text>
+<text x="195" y="72" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Shape</text>
+<text x="270" y="72" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Flick</text>
+<text x="345" y="72" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Lock</text>
+<text x="60" y="124" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Spread</text>
+<text x="150" y="124" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Shift</text>
+<text x="45" y="183" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Poly pitch</text>
+<text x="120" y="183" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Poly gate</text>
+<text x="195" y="183" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Master V/Oct</text>
+<text x="270" y="183" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Master gate</text>
+<text x="345" y="183" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Shape CV</text>
+<text x="45" y="231" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Voice 1</text>
+<text x="120" y="231" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Voice 2</text>
+<text x="195" y="231" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Voice 3</text>
+<text x="270" y="231" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Voice 4</text>
+<text x="345" y="231" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Spread CV</text>
+<text x="395" y="231" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Shift CV</text>
+<text x="60" y="307" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Out L</text>
+<text x="150" y="307" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Out R</text>
+</svg>

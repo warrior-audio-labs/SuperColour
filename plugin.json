@@ -1,0 +1,26 @@
+{
+  "slug": "SuperColour",
+  "name": "SuperColour",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SuperColour",
+  "manualUrl": "https://github.com/warrior-audio-labs/SuperColour",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SuperColour",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SuperColour",
+      "name": "Supercolour",
+      "description": "Accessible four-voice supersaw oscillator with saw-square morphing, per-wave hard sync, spread detune and stereo output for RackAccess.",
+      "tags": [
+        "Oscillator",
+        "Utility"
+      ]
+    }
+  ]
+}
