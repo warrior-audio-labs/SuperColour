@@ -1,10 +1,6 @@
 # Supercolour
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what this module is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
-
-_Placeholder — module description to be supplied by the owner._
+This is super colour. A module for VCV Rack. Which gives you the stacked and detuned  supersaw/supersquare sound. You may be familiar with this sound in terms of supersaws from genres like 90s Trance and in terms of supersquares from genres like UK Grime. I wanted to be able to experiment with these sounds in the context of VCV Rack, so I made this plugin. It is completely compatible with rack access and should be able to be used by blind users using screen readers. It was vibe coded with AI, open code specifically. I am not a software developer and I do not claim to be. If you are a user, feel free to enjoy this plugin and let me know and report any bugs or any errors you find. If you are a developer and feel that you can make meaningful contributions to this plugin, then please feel free to submit your contributions for review.
 
 An accessible four-voice supersaw oscillator for VCV Rack, designed for
 RackAccess: four voices of seven morphing saw-to-square waves with spread
